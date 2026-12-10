@@ -21,12 +21,12 @@ function renderProjects(projects) {
   `).join('');
 }
 
-function renderExperience(items) {
-  document.querySelector('#experience-list').innerHTML = items.map((item) => `
+function renderCapabilities(items) {
+  document.querySelector('#capabilities-list').innerHTML = items.map((item) => `
     <article class="experience-item reveal">
-      <div><div class="experience-company">${escapeHtml(item.company)}</div><div class="experience-role">${escapeHtml(item.position)}</div></div>
+      <div><div class="experience-company">${escapeHtml(item.title || item.Title || 'Capability')}</div></div>
       <p class="experience-description">${escapeHtml(item.description)}</p>
-      <span class="experience-period">${escapeHtml(item.period)}</span>
+      <span class="experience-period">CAPABILITY</span>
     </article>
   `).join('');
 }
@@ -98,13 +98,13 @@ async function init() {
     email.textContent = portfolio.contact.email;
 
     renderProjects(portfolio.projects);
-    renderExperience(portfolio.experience);
+    renderCapabilities(portfolio.capabilities ?? []);
     renderEducation(portfolio.education);
     renderSocials(portfolio.socials);
     setupInteractions();
   } catch (error) {
     console.error(error);
-    document.querySelector('main').innerHTML = '<p class="load-error">Portfolio content could not be loaded. Open this site through a local web server and try again.</p>';
+    document.querySelector('main').innerHTML = '<p class="load-error">Portfolio content could not be loaded. Check that portfolio.json is valid and contains the expected fields.</p>';
   }
 }
 
