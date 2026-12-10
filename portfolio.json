@@ -1,0 +1,71 @@
+{
+  "name": "Rashmi Dwivedi",
+  "title": "Project Manager",
+  "availability": "Available for select projects",
+  "location": "Prayagraj, India · Open to remote",
+  "intro": "I bring people, plans, and priorities together to move projects from kickoff to successful delivery.",
+  "portrait": "images/rashmi-portrait.jpg",
+  "aboutHeadline": "I keep complex projects clear, coordinated, and moving forward.",
+  "about": "I turn project goals into clear plans, align stakeholders, and help cross-functional teams deliver. My approach combines proactive communication, practical risk management, and steady progress tracking so teams can focus on the work that matters.",
+  "contact": {
+    "email": "rashmidwivedi723@gmail.com",
+    "note": "Based in Prayagraj, India · open to remote opportunities."
+  },
+  "socials": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/rashmi-dwivedi-7026a0340?utm_source=share_via&utm_content=profile&utm_medium=member_ios" }
+  ],
+  "projects": [
+    {
+      "title": "Digital Product Launch",
+      "year": "2025",
+      "image": "images/project-team-delivery.jpg",
+      "alt": "A cross-functional team collaborating around a table",
+      "description": "Coordinated a cross-functional product launch from scope definition through release. The project focused on aligning stakeholders, setting milestones, tracking dependencies and risks, and keeping teams working from a shared delivery plan.",
+      "links": [
+        { "label": "Request project details", "url": "mailto:rashmidwivedi723@gmail.com?subject=Digital%20Product%20Launch" }
+      ]
+    },
+    {
+      "title": "Operations Improvement",
+      "year": "2024",
+      "image": "images/project-operations.jpg",
+      "alt": "A bright collaborative workspace prepared for a planning session",
+      "description": "Mapped an operational workflow, aligned stakeholders on priority improvements, and coordinated a phased rollout. The delivery approach emphasized clear ownership, realistic sequencing, and feedback after implementation.",
+      "links": [
+        { "label": "Request project details", "url": "mailto:rashmidwivedi723@gmail.com?subject=Operations%20Improvement" }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Project planning",
+      "position": "Scope · Milestones · Ownership",
+      "period": "INITIATE",
+      "description": "Translate goals into measurable outcomes, delivery plans, dependencies, and clear ownership."
+    },
+    {
+      "company": "Stakeholder coordination",
+      "position": "Cross-functional team delivery",
+      "period": "DELIVER",
+      "description": "Keep teams aligned through clear communication, decision tracking, and predictable project updates."
+    },
+    {
+      "company": "Project controls",
+      "position": "Risks · Progress · Improvement",
+      "period": "IMPROVE",
+      "description": "Track schedules, surface blockers early, and use delivery feedback to guide practical improvements."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Parsons School of Design",
+      "qualification": "BFA, Communication Design",
+      "period": "2014 — 2018"
+    },
+    {
+      "institution": "School of Visual Arts",
+      "qualification": "Continuing Education, Creative Coding",
+      "period": "2021"
+    }
+  ]
+}
