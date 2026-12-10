@@ -82,7 +82,7 @@ async function init() {
 
     document.title = `${portfolio.name} — ${portfolio.title}`;
     document.querySelector('meta[name="description"]').content = portfolio.intro;
-    document.querySelector('#hero-title').innerHTML = `<span class="hero-name">${escapeHtml(portfolio.name.split(' ')[0])}</span><span class="hero-role">${escapeHtml(portfolio.title)}</span>`;
+    document.querySelector('#hero-title').innerHTML = `<span class="hero-name">${escapeHtml(portfolio.name)}</span><span class="hero-role">${escapeHtml(portfolio.title)}</span>`;
     document.querySelector('#availability').textContent = portfolio.availability;
     document.querySelector('#hero-intro').textContent = portfolio.intro;
     document.querySelector('#portrait').src = portfolio.portrait;
