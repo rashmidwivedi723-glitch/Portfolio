@@ -3,13 +3,13 @@
     "title": "Project Manager",
     "availability": "Available for select projects",
     "location": "Prayagraj, India · Open to remote",
-    "intro": "I bring people, plans, and priorities together to move projects from kickoff to successful delivery.",
+    "intro": "I bridge user needs, business priorities, and technology to shape solutions that create real value.",
     "portrait": "images/rashmi-portrait.jpg",
-    "aboutHeadline": "I keep complex projects clear, coordinated, and moving forward.",
-    "about": "I turn project goals into clear plans, align stakeholders, and help cross-functional teams deliver. My approach combines proactive communication, practical risk management, and steady progress tracking so teams can focus on the work that matters.",
+    "aboutHeadline": "Aspiring Product Manager |Product Strategy| AI & Emerging Technologies.",
+    "about": " I'm driven by curiosity, structured thinking, and the challenge of turning idea into meaningful outcomes. I turn project goals into clear plans, align stakeholders and help cross- functional teams deliver. My approach combines proactive communication, practical risk management, and consistent progress tracking to keep teams aligned and focused on what matters most with a background in English Literature and growing foundation in product management and applied AI, I bring together research, analytical thinking, communication, and a user- first perspective. I enjoy simplifying complexity, solving problems, and exploring how thoughtful products and effective execution can create real value.",
     "contact": {
         "email": "rashmidwivedi723@gmail.com",
-        "note": "Based in Prayagraj, India · open to remote opportunities."
+        "note": "Based in Prayagraj, India · open to remote, Hybrid & On-site opportunities."
     },
     "socials": [
         {
@@ -19,11 +19,10 @@
     ],
     "projects": [
         {
-            "title": "Digital Product Launch",
-            "year": "2025",
+            "title": "Rewear- Occassion Fashion Resale & Rental platform",
+            "year": "2026",
             "image": "images/project-team-delivery.jpg",
-            "alt": "A cross-functional team collaborating around a table",
-            "description": "Coordinated a cross-functional product launch from scope definition through release. The project focused on aligning stakeholders, setting milestones, tracking dependencies and risks, and keeping teams working from a shared delivery plan.",
+            "description": "Rewear- Occassion Fashion Resale & Rental platform., Developed a hyperlocal fashion resale and rental marketplace concept to make occasion wear more affordable and accessible. Defined target customer segments, Value proposition, and a sustainable business model focused on reusing occasion- specific clothing.",
             "links": [
                 {
                     "label": "Request project details",
@@ -32,11 +31,10 @@
             ]
         },
         {
-            "title": "Operations Improvement",
-            "year": "2024",
+            "title": "HireMate- AI-Powered Mock Interview Platform",
+            "year": "2026",
             "image": "images/project-operations.jpg",
-            "alt": "A bright collaborative workspace prepared for a planning session",
-            "description": "Mapped an operational workflow, aligned stakeholders on priority improvements, and coordinated a phased rollout. The delivery approach emphasized clear ownership, realistic sequencing, and feedback after implementation.",
+            "description": "HireMate- AI-Powered Mock Interview Platform., Conceptualized an AI- powered mock interview platform offering role- specific and company focused interview practice. Defined the target audience, MVP Features, AI driven feedback experience, pricing strategy, and Go-to-Market approach to improve interview readiness.",
             "links": [
                 {
                     "label": "Request project details",
@@ -59,9 +57,26 @@
             "description": "Working with PRDs, user journeys, wireframes, prototypes, prioritization frameworks, and cross-functional coordination."
         },
         {
-            "Title": "Product Execution & Delivery",
-            "description": "Working with PRDs, user journeys, wireframes, prototypes, prioritization frameworks, and cross-functional coordination."
+            "Title": "AI in product management",
+            "description": "Exploring AI powered product experience, LLM applications, RAG workflows, and AI assisted product development."
         }
+    ],
+    "skills": [
+        "Product Strategy",
+        "Product Discovery",
+        "User Research",
+        "Competitor Analysis",
+        "Product Requirement Documents (PRDs)",
+        "Wireframing & Prototyping",
+        "Product Roadmapping",
+        "Agile Methodology",
+        "A/B Testing",
+        "Product Analytics",
+        "Prompt Engineering",
+        "Generative AI",
+        "Figma",
+        "Google Sheets",
+        "Microsoft Excel"
     ],
     "education": [
         {
@@ -70,7 +85,7 @@
             "period": "2022 — 2024"
         },
         {
-            "institution": "Indian Institute of Technology (IIT) Roorkee",
+            "institution": "iHub Divya Smpark, Indian Institute of Technology (IIT) Roorkee",
             "qualification": "Product Management with Applied AI",
             "period": "2026 — 2027"
         }

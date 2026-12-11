@@ -9,6 +9,42 @@ const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (character) => (
 })[character]);
 
 const projectGrid = document.querySelector('#project-grid');
+const themeToggle = document.querySelector('#theme-toggle');
+
+function setTheme(theme, savePreference = false) {
+  const isDark = theme === 'dark';
+  const nextTheme = isDark ? 'light' : 'dark';
+  document.documentElement.dataset.theme = theme;
+  document.querySelector('meta[name="theme-color"]').content = isDark ? '#141a16' : '#f3f5f0';
+  themeToggle.setAttribute('aria-pressed', String(isDark));
+  themeToggle.setAttribute('aria-label', `Switch to ${nextTheme} theme`);
+  themeToggle.title = `Switch to ${nextTheme} theme`;
+  themeToggle.querySelector('.theme-toggle-icon').textContent = isDark ? '☼' : '☾';
+
+  if (savePreference) {
+    try {
+      localStorage.setItem('portfolio-theme', theme);
+    } catch {}
+  }
+}
+
+function setupThemeToggle() {
+  const systemPreference = window.matchMedia('(prefers-color-scheme: dark)');
+  let savedTheme = null;
+  try {
+    savedTheme = localStorage.getItem('portfolio-theme');
+  } catch {}
+
+  setTheme(savedTheme || (systemPreference.matches ? 'dark' : 'light'));
+  themeToggle.addEventListener('click', () => {
+    const currentTheme = document.documentElement.dataset.theme;
+    setTheme(currentTheme === 'dark' ? 'light' : 'dark', true);
+  });
+
+  if (!savedTheme) {
+    systemPreference.addEventListener('change', (event) => setTheme(event.matches ? 'dark' : 'light'));
+  }
+}
 
 function renderProjects(projects) {
   projectGrid.innerHTML = projects.map((project, index) => `
@@ -37,6 +73,12 @@ function renderEducation(items) {
       <div><div class="education-institution">${escapeHtml(item.institution)}</div><div class="education-qualification">${escapeHtml(item.qualification)}</div></div>
       <span class="education-period">${escapeHtml(item.period)}</span>
     </div>
+  `).join('');
+}
+
+function renderSkills(items) {
+  document.querySelector('#skills-list').innerHTML = items.map((skill) => `
+    <li>${escapeHtml(skill)}</li>
   `).join('');
 }
 
@@ -75,6 +117,7 @@ function setupInteractions() {
 }
 
 async function init() {
+  setupThemeToggle();
   try {
     const response = await fetch(dataUrl);
     if (!response.ok) throw new Error(`Portfolio data request failed: ${response.status}`);
@@ -99,6 +142,7 @@ async function init() {
 
     renderProjects(portfolio.projects);
     renderCapabilities(portfolio.capabilities ?? []);
+    renderSkills(portfolio.skills ?? []);
     renderEducation(portfolio.education);
     renderSocials(portfolio.socials);
     setupInteractions();

@@ -15,12 +15,16 @@
   <body>
     <header class="site-header">
       <a class="wordmark" href="#home" aria-label="Rashmi Dwivedi, home">RD<span class="wordmark-dot">.</span></a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme">
+        <span class="theme-toggle-icon" aria-hidden="true">☾</span>
+      </button>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation">
         <span></span><span></span>
       </button>
       <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <a href="#work">Work</a>
         <a href="#capabilities">Capabilities</a>
+        <a href="#skills">Skills</a>
         <a href="#education">Education</a>
         <a href="#about">About</a>
         <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
@@ -58,6 +62,14 @@
           <p class="section-note">Clear ownership, aligned teams,<br />steady delivery.</p>
         </div>
         <div class="experience-list page-wrap" id="capabilities-list"></div>
+      </section>
+
+      <section class="skills-section section-pad" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading page-wrap">
+          <div><p class="eyebrow">TOOLS & EXPERTISE</p><h2 id="skills-title">Skills<span class="heading-mark">.</span></h2></div>
+          <p class="section-note">Methods and tools for<br />building better products.</p>
+        </div>
+        <ul class="skills-list page-wrap" id="skills-list"></ul>
       </section>
 
       <section class="education-section section-pad" id="education" aria-labelledby="education-title">
