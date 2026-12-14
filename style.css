@@ -76,7 +76,7 @@ button { color: inherit; font: inherit; }
 .hero-visual { position: relative; width: 100%; max-width: 435px; justify-self: end; }
 .hero-visual > img { display: block; width: 100%; aspect-ratio: 0.79; object-fit: cover; object-position: center 35%; filter: saturate(0.82); }
 .image-caption { display: flex; justify-content: space-between; padding-top: 10px; color: var(--muted); font: 9px var(--font-mono); }
-.hero-sticker { position: absolute; top: 52px; left: -52px; width: 112px; height: 112px; background: var(--lime); border-radius: 50%; display: grid; place-content: center; text-align: center; font: 10px/1.45 var(--font-mono); transform: rotate(-12deg); }
+.hero-sticker { position: absolute; top: 52px; left: -52px; width: 112px; height: 112px; background: var(--coral); border-radius: 50%; display: grid; place-content: center; text-align: center; font: 10px/1.45 var(--font-mono); transform: rotate(-12deg); }
 .hero-sticker span { position: absolute; right: 12px; bottom: 8px; font: 22px var(--font-display); }
 .scroll-cue { position: absolute; bottom: 30px; left: 50%; width: 25px; height: 38px; border: 1px solid #aeb5ab; border-radius: 20px; display: grid; justify-items: center; padding-top: 7px; }
 .scroll-cue span { width: 3px; height: 7px; border-radius: 3px; background: var(--coral); animation: scroll-dot 1.5s ease-in-out infinite; }
